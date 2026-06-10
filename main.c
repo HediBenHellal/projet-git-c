@@ -4,8 +4,7 @@
 #include <string.h>
 #include <dirent.h>
 #include <sys/stat.h>
-//hedi
-//iii
+
 int hashFile(char *source, char *dest)
 {
     char command[1000];
